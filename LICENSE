@@ -1,0 +1,16 @@
+Mirradesk - Freeware License
+Copyright (c) 2026 Mirradesk. All rights reserved.
+
+You may download, install and use Mirradesk free of charge on your own devices.
+
+You may NOT:
+  - copy, modify, decompile, reverse engineer or create derivative works of the software;
+  - redistribute, sell, rent or publish the software or any part of it, except by linking to this page;
+  - remove or change any copyright or license notices.
+
+The source code is not published. The software is provided "AS IS", without warranty of any kind,
+express or implied. In no event shall the authors be liable for any claim, damages or other liability
+arising from the use of the software.
+
+Third-party components keep their own licenses: .NET (MIT), AndroidX / OkHttp (Apache-2.0).
+FFmpeg is not included and is installed separately by the user under its own license (LGPL/GPL).
