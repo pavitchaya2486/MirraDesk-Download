@@ -6,11 +6,11 @@
 
 <p align="center">
   <b>ใช้คอมหลายเครื่อง + มือถือ/แท็บเล็ต เหมือนเป็นเครื่องเดียว</b><br>
-  One mouse and keyboard across your PCs, your PC screen on your phone, files and drives everywhere — on your own network, no cloud.
+  One mouse and keyboard across your PCs, your PC screen on your phone, files and drives everywhere — directly on your own network, or by 9-digit ID from anywhere.
 </p>
 
 <p align="center">
-  <a href="https://github.com/pavitchaya2486/MirraDesk-Download/releases/latest"><b>⬇️ ดาวน์โหลดเวอร์ชันล่าสุด (1.1.0)</b></a>
+  <a href="https://github.com/pavitchaya2486/MirraDesk-Download/releases/latest"><b>⬇️ ดาวน์โหลดเวอร์ชันล่าสุด (1.3.0)</b></a>
 </p>
 
 ---
@@ -19,7 +19,7 @@
 
 หลายคนมีคอมมากกว่า 1 เครื่องบนโต๊ะ เช่น คอมตั้งโต๊ะสำหรับงานหนัก และโน้ตบุ๊กอีกเครื่อง แต่ต้องสลับเมาส์ สลับคีย์บอร์ด ส่งไฟล์ผ่านไลน์หรือแฟลชไดรฟ์ และถ้าอยากดูหรือคุมคอมจากมือถือ ก็ต้องลงอีกแอปหนึ่งที่ส่งภาพผ่านเซิร์ฟเวอร์ต่างประเทศจนช้า
 
-**Mirradesk รวมทุกอย่างนี้ไว้ในแอปเดียว** และทำงานตรงภายในบ้านหรือออฟฟิศของคุณเอง (สายแลน, Wi-Fi หรือฮอตสปอต) ไม่ส่งข้อมูลผ่านคลาวด์ จึงเร็วและเป็นส่วนตัว
+**Mirradesk รวมทุกอย่างนี้ไว้ในแอปเดียว** และทำงานตรงภายในบ้านหรือออฟฟิศของคุณเอง (สายแลน, Wi-Fi หรือฮอตสปอต) ในวงเดียวกันไม่ส่งข้อมูลผ่านคลาวด์ จึงเร็วและเป็นส่วนตัว ถ้าอยู่คนละเครือข่าย ต่อด้วย ID 9 หลักผ่านตัวกลางที่เข้ารหัสจากต้นทางถึงปลายทาง
 
 **Mirradesk ช่วยคุณได้อย่างไร**
 
@@ -60,7 +60,7 @@
 3. อีกเครื่องจะแสดงรหัส 6 หลัก ให้กรอกรหัสนั้น แล้วกดอนุญาตบนเครื่องปลายทาง
 
 ### 2) ผสานเครื่อง (เมาส์ข้ามจอ)
-ผสานเครื่องปิดไว้เป็นค่าเริ่มต้น เปิดทีละเครื่องที่ **อุปกรณ์ → จัดการ → ผสานเครื่อง** แล้วลากกล่องจอของอีกเครื่องไปไว้ด้านเดียวกับที่ตั้งอยู่จริงบนโต๊ะ (ซ้าย/ขวา/บน/ล่าง) เส้นเรืองแสง **"ขอบที่เมาส์ข้าม"** คือจุดที่เมาส์จะข้ามไป กด **Ctrl+Alt+Esc** เพื่อดึงเมาส์กลับเครื่องนี้ทันที
+ผสานเครื่องปิดไว้เป็นค่าเริ่มต้น เปิดเมนู **ผสานเครื่อง** แล้วลากกล่องจอของอีกเครื่องไปไว้ด้านเดียวกับที่ตั้งอยู่จริงบนโต๊ะ (ซ้าย/ขวา/บน/ล่าง) เส้นเรืองแสง **"ขอบที่เมาส์ข้าม"** คือจุดที่เมาส์จะข้ามไป กด **Ctrl+Alt+Esc** เพื่อดึงเมาส์กลับเครื่องนี้ทันที
 
 <p align="center"><img src="images/mirradesk-pc-layout.png" width="760" alt="Screen layout"></p>
 
@@ -88,18 +88,18 @@
 ## 3. วิธีดาวน์โหลดและติดตั้ง
 
 **ความต้องการของระบบ**
-- คอม: Windows 10/11 64-bit — ไม่ต้องลงอะไรเพิ่ม ตัวติดตั้งมี .NET 8, FFmpeg (ส่งภาพ/เสียง) และไดรเวอร์จอย ViGEmBus มาในตัว ส่วน Tailscale (ต่อจากนอกบ้าน) ตัวติดตั้งจะดาวน์โหลดจากเว็บทางการให้ถ้าเลือกไว้
+- คอม: Windows 10/11 64-bit — ไม่ต้องลงอะไรเพิ่ม ตัวติดตั้งมี .NET 8, FFmpeg (ส่งภาพ/เสียง) และไดรเวอร์จอย ViGEmBus มาในตัว
 - มือถือ/แท็บเล็ต: Android 8.0 ขึ้นไป
-- ทุกเครื่องอยู่ในวงเน็ตเดียวกัน (สายแลน, Wi-Fi หรือฮอตสปอตเดียวกัน) หรือใช้ Tailscale เมื่ออยู่นอกบ้าน
+- ทุกเครื่องอยู่ในวงเน็ตเดียวกัน (สายแลน, Wi-Fi หรือฮอตสปอตเดียวกัน) หรือต่อด้วย ID 9 หลักเมื่ออยู่คนละเครือข่าย (ผสานเครื่องใช้ได้เฉพาะวงเดียวกัน)
 
 **ติดตั้งบนคอม Windows**
-1. ดาวน์โหลด `MirradeskSetup-1.1.0.exe` (ประมาณ 230 MB) จากหัวข้อ 4
+1. ดาวน์โหลด `MirradeskSetup-1.3.0.exe` (ประมาณ 300 MB) จากหัวข้อ 4
 2. ดับเบิลคลิกแล้วกด **ถัดไป** ตามขั้นตอน (ต้องกด **Yes** เพื่ออนุญาตสิทธิ์ผู้ดูแล 1 ครั้ง สำหรับตั้งไฟร์วอลล์และให้เปิดเองตอนล็อกอิน)
 3. ถ้า Windows SmartScreen เตือน ให้กด **More info → Run anyway** (ตัวติดตั้งยังไม่ได้เซ็นดิจิทัล)
 4. ทำแบบเดียวกันบนคอมทุกเครื่อง แล้วจับคู่ตามหัวข้อ 2
 
 **ติดตั้งบน Android**
-1. ดาวน์โหลด `Mirradesk-1.1.0.apk` บนมือถือ/แท็บเล็ต
+1. ดาวน์โหลด `Mirradesk-1.3.0.apk` บนมือถือ/แท็บเล็ต
 2. เปิดไฟล์ แล้วอนุญาต **ติดตั้งแอปที่ไม่รู้จัก** สำหรับเบราว์เซอร์หรือแอปจัดการไฟล์
 3. กด **ติดตั้ง** แล้วเปิดแอป Mirradesk
 
@@ -111,9 +111,10 @@
 
 | ไฟล์ | สำหรับ | ลิงก์ |
 |---|---|---|
-| `MirradeskSetup-1.1.0.exe` | Windows 10/11 (64-bit) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.1.0/MirradeskSetup-1.1.0.exe) |
-| `Mirradesk-1.1.0.apk` | Android 8.0+ (มือถือ/แท็บเล็ต) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.1.0/Mirradesk-1.1.0.apk) |
-| `SHA256SUMS.txt` | ตรวจสอบความถูกต้องของไฟล์ | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.1.0/SHA256SUMS.txt) |
+| `MirradeskSetup-1.3.0.exe` | Windows 10/11 (64-bit) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.3.0/MirradeskSetup-1.3.0.exe) |
+| `Mirradesk-1.3.0-extracted.zip` | Windows แบบแตกไฟล์แล้วใช้ได้เลย | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.3.0/Mirradesk-1.3.0-extracted.zip) |
+| `Mirradesk-1.3.0.apk` | Android 8.0+ (มือถือ/แท็บเล็ต) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.3.0/Mirradesk-1.3.0.apk) |
+| `SHA256SUMS.txt` | ตรวจสอบความถูกต้องของไฟล์ | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.3.0/SHA256SUMS.txt) |
 
 ทุกเวอร์ชันอยู่ที่หน้า [Releases](https://github.com/pavitchaya2486/MirraDesk-Download/releases)
 
