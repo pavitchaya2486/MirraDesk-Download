@@ -10,10 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pavitchaya2486/MirraDesk-Download/releases/latest"><b>⬇️ ดาวน์โหลดเวอร์ชันล่าสุด (1.5.0)</b></a>
+  <a href="https://github.com/pavitchaya2486/MirraDesk-Download/releases/latest"><b>⬇️ ดาวน์โหลดเวอร์ชันล่าสุด (1.5.1)</b></a>
 </p>
 
 ---
+
+## มีอะไรใหม่ใน 1.5.1
+
+- **แก้การอัดวิดีโอ** ตอนมีคนดูจอพร้อมกันมากกว่า 1 เครื่อง ไฟล์วิดีโอเคยเสีย ตอนนี้อัดได้ปกติ
+- แอปมือถือไม่ได้เปลี่ยน ใช้ 1.5.0 เดิมได้เลย และ 1.5.1 คุยกับ 1.5.0 ได้
 
 ## มีอะไรใหม่ใน 1.5.0
 
@@ -26,8 +31,8 @@
 - **ตัวติดตั้งเล็กลง** และถ้าไฟล์อัปเดตเสีย โปรแกรมเดิมยังทำงานต่อ
 - **ไม่ต้องล็อกอิน** ใช้การจับคู่ หรือ ID 9 หลักกับรหัสผ่าน
 
-> ⚠️ **ถ้าใช้เวอร์ชันเก่าอยู่ อ่านก่อน:** 1.5.0 คุยกับเวอร์ชันก่อนหน้าไม่ได้ จึงต้องอัปเดตคอมทุกเครื่องพร้อมกัน
-> - **คอม:** เปิดตัวติดตั้ง 1.5.0 ทับได้เลย การตั้งค่าและเครื่องที่จับคู่ไว้จะถูกย้ายมาให้ ส่วนฟีเจอร์เสริม เช่น คุมมือถือ ต้องติดตั้งใหม่
+> ⚠️ **ถ้าใช้เวอร์ชันเก่าอยู่ อ่านก่อน:** ตั้งแต่ 1.5 คุยกับ 1.4 หรือเก่ากว่าไม่ได้ จึงต้องอัปเดตคอมทุกเครื่องพร้อมกัน
+> - **คอม:** เปิดตัวติดตั้ง 1.5.1 ทับได้เลย การตั้งค่าและเครื่องที่จับคู่ไว้จะถูกย้ายมาให้ ส่วนฟีเจอร์เสริม เช่น คุมมือถือ ต้องติดตั้งใหม่
 > - **มือถือ/แท็บเล็ต:** ติดตั้งแอปใหม่ จับคู่กับคอมอีกครั้ง แล้วลบแอปเดิม
 
 ---
@@ -113,7 +118,7 @@
 - ทุกเครื่องอยู่ในวงเน็ตเดียวกัน (สายแลน, Wi-Fi หรือฮอตสปอตเดียวกัน) หรือต่อด้วย ID 9 หลักเมื่ออยู่คนละเครือข่าย (ผสานเครื่องใช้ได้เฉพาะวงเดียวกัน)
 
 **ติดตั้งบนคอม Windows**
-1. ดาวน์โหลด `MirradeskSetup-1.5.0.exe` (ประมาณ 180 MB) จากหัวข้อ 4
+1. ดาวน์โหลด `MirradeskSetup-1.5.1.exe` (ประมาณ 180 MB) จากหัวข้อ 4
 2. ดับเบิลคลิกแล้วกด **ถัดไป** ตามขั้นตอน (ต้องกด **Yes** เพื่ออนุญาตสิทธิ์ผู้ดูแล 1 ครั้ง สำหรับตั้งไฟร์วอลล์และให้เปิดเองตอนล็อกอิน)
 3. ถ้า Windows SmartScreen เตือน ให้กด **More info → Run anyway** (ตัวติดตั้งยังไม่ได้เซ็นดิจิทัล)
 4. ทำแบบเดียวกันบนคอมทุกเครื่อง แล้วจับคู่ตามหัวข้อ 2
@@ -131,10 +136,10 @@
 
 | ไฟล์ | สำหรับ | ลิงก์ |
 |---|---|---|
-| `MirradeskSetup-1.5.0.exe` | Windows 10/11 (64-bit) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.0/MirradeskSetup-1.5.0.exe) |
-| `Mirradesk-1.5.0-extracted.zip` | Windows แบบแตกไฟล์แล้วใช้ได้เลย | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.0/Mirradesk-1.5.0-extracted.zip) |
-| `Mirradesk-1.5.0.apk` | Android 8.0+ (มือถือ/แท็บเล็ต) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.0/Mirradesk-1.5.0.apk) |
-| `SHA256SUMS.txt` | ตรวจสอบความถูกต้องของไฟล์ | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.0/SHA256SUMS.txt) |
+| `MirradeskSetup-1.5.1.exe` | Windows 10/11 (64-bit) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.1/MirradeskSetup-1.5.1.exe) |
+| `Mirradesk-1.5.1-extracted.zip` | Windows แบบแตกไฟล์แล้วใช้ได้เลย | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.1/Mirradesk-1.5.1-extracted.zip) |
+| `Mirradesk-1.5.0.apk` | Android 8.0+ (มือถือ/แท็บเล็ต) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.1/Mirradesk-1.5.0.apk) |
+| `SHA256SUMS.txt` | ตรวจสอบความถูกต้องของไฟล์ | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v1.5.1/SHA256SUMS.txt) |
 
 ทุกเวอร์ชันอยู่ที่หน้า [Releases](https://github.com/pavitchaya2486/MirraDesk-Download/releases)
 
