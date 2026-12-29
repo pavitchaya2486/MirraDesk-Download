@@ -13,4 +13,4 @@ express or implied. In no event shall the authors be liable for any claim, damag
 arising from the use of the software.
 
 Third-party components keep their own licenses: .NET (MIT), AndroidX / OkHttp (Apache-2.0).
-FFmpeg 8.1 (GPL v3) and ViGEmBus (BSD-3-Clause) are included as separate programs; their license texts are in the install folder.
+FFmpeg 8.1 (GPL v3), ViGEmBus (BSD-3-Clause), Android Debug Bridge (Apache-2.0) and Virtual Display Driver (MIT) are included as separate programs; their license texts are in the install folder.
