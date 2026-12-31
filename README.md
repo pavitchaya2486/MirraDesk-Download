@@ -10,22 +10,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pavitchaya2486/MirraDesk-Download/releases/tag/v2.0.0-beta"><b>⬇️ ดาวน์โหลด 2.0.0 beta (ใหม่ล่าสุด)</b></a><br>
+  <a href="https://github.com/pavitchaya2486/MirraDesk-Download/releases/tag/v2.0.0-beta2"><b>⬇️ ดาวน์โหลด 2.0.0 beta 2 (ใหม่ล่าสุด)</b></a><br>
   <a href="https://github.com/pavitchaya2486/MirraDesk-Download/releases/tag/v1.7.2">หรือใช้ 1.7.2 ถ้าไม่อยากใช้รุ่นทดสอบ</a>
 </p>
 
 ---
 
-## มีอะไรใหม่ใน 2.0.0 beta
+## มีอะไรใหม่ใน 2.0.0 beta 2
 
 > 🧪 **รุ่นทดสอบ** หน้าตาใหม่ทั้งแอปมือถือและโปรแกรมบนคอม อาจยังมีจุดที่ไม่เรียบร้อย ภาพตัวอย่างในหน้านี้ยังเป็นหน้าตาเดิม
 
 - **หน้าตาใหม่ "บานกระจก"** พื้นดำหรือขาวตามธีมของเครื่อง แถบลอยแบบกระจก และไอคอนวาดใหม่ทั้งชุด ปรับความใสและลดการเคลื่อนไหวได้ในตั้งค่า
 - **แถบเมนูล่างบนมือถือ** หดลงเมื่อเลื่อนอ่าน และกลับขึ้นมาเมื่อเลื่อนกลับ
 - **ภาษาอังกฤษครบขึ้น** ข้อความในแอปเปลี่ยนตามภาษาที่เลือก
+- **ส่งไฟล์จากมือถือไม่สะดุด** สลับธีมหรือขนาดตัวอักษรระหว่างส่ง การส่งทำต่อจนจบ (แก้จาก beta แรก)
 - **จอเสริมเปิดติดแน่นอนขึ้น** ตอนคอมกำลังแชร์เน็ตให้เครื่องอื่น
 
-**อัปเดตจาก 1.5 ถึง 1.7.2:** กดอัปเดตในโปรแกรมหรือในแอปได้เลย การตั้งค่าอยู่ครบ
+**อัปเดตจาก 1.5 ขึ้นไป รวมถึง beta แรก:** กดอัปเดตในโปรแกรมหรือในแอปได้เลย การตั้งค่าอยู่ครบ
 
 **กลับไปใช้ 1.7.2:** บนคอมเปิดตัวติดตั้ง 1.7.2 ทับ ส่วนบนมือถือต้องถอนแอปก่อน แล้วลง 1.7.2 และจับคู่ใหม่
 
@@ -166,13 +167,13 @@
 - ทุกเครื่องอยู่ในวงเน็ตเดียวกัน (สายแลน, Wi-Fi หรือฮอตสปอตเดียวกัน) หรือต่อด้วย ID 9 หลักเมื่ออยู่คนละเครือข่าย (ผสานเครื่องใช้ได้เฉพาะวงเดียวกัน)
 
 **ติดตั้งบนคอม Windows**
-1. ดาวน์โหลด `MirradeskSetup-2.0.0-beta.exe` (ประมาณ 180 MB) จากหัวข้อ 4
+1. ดาวน์โหลด `MirradeskSetup-2.0.0-beta2.exe` (ประมาณ 180 MB) จากหัวข้อ 4
 2. ดับเบิลคลิกแล้วกด **ถัดไป** ตามขั้นตอน (ต้องกด **Yes** เพื่ออนุญาตสิทธิ์ผู้ดูแล 1 ครั้ง สำหรับตั้งไฟร์วอลล์และให้เปิดเองตอนล็อกอิน)
 3. ถ้า Windows SmartScreen เตือน ให้กด **More info → Run anyway** (ตัวติดตั้งยังไม่ได้เซ็นดิจิทัล)
 4. ทำแบบเดียวกันบนคอมทุกเครื่อง แล้วจับคู่ตามหัวข้อ 2
 
 **ติดตั้งบน Android**
-1. ดาวน์โหลด `Mirradesk-2.0.0-beta.apk` บนมือถือ/แท็บเล็ต
+1. ดาวน์โหลด `Mirradesk-2.0.0-beta2.apk` บนมือถือ/แท็บเล็ต
 2. เปิดไฟล์ แล้วอนุญาต **ติดตั้งแอปที่ไม่รู้จัก** สำหรับเบราว์เซอร์หรือแอปจัดการไฟล์
 3. กด **ติดตั้ง** แล้วเปิดแอป Mirradesk
 
@@ -184,10 +185,10 @@
 
 | ไฟล์ | สำหรับ | ลิงก์ |
 |---|---|---|
-| `MirradeskSetup-2.0.0-beta.exe` | Windows 10/11 (64-bit) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta/MirradeskSetup-2.0.0-beta.exe) |
-| `Mirradesk-2.0.0-beta-extracted.zip` | Windows แบบแตกไฟล์แล้วใช้ได้เลย | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta/Mirradesk-2.0.0-beta-extracted.zip) |
-| `Mirradesk-2.0.0-beta.apk` | Android 8.0+ (มือถือ/แท็บเล็ต) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta/Mirradesk-2.0.0-beta.apk) |
-| `SHA256SUMS.txt` | ตรวจสอบความถูกต้องของไฟล์ | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta/SHA256SUMS.txt) |
+| `MirradeskSetup-2.0.0-beta2.exe` | Windows 10/11 (64-bit) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta2/MirradeskSetup-2.0.0-beta2.exe) |
+| `Mirradesk-2.0.0-beta2-extracted.zip` | Windows แบบแตกไฟล์แล้วใช้ได้เลย | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta2/Mirradesk-2.0.0-beta2-extracted.zip) |
+| `Mirradesk-2.0.0-beta2.apk` | Android 8.0+ (มือถือ/แท็บเล็ต) | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta2/Mirradesk-2.0.0-beta2.apk) |
+| `SHA256SUMS.txt` | ตรวจสอบความถูกต้องของไฟล์ | [ดาวน์โหลด](https://github.com/pavitchaya2486/MirraDesk-Download/releases/download/v2.0.0-beta2/SHA256SUMS.txt) |
 
 ทุกเวอร์ชันอยู่ที่หน้า [Releases](https://github.com/pavitchaya2486/MirraDesk-Download/releases)
 
